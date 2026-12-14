@@ -1,115 +1,123 @@
-<div align="center">
+ <div align="center">
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · amennajeeb</sub></p>
-<h1>Amen Najeeb</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Building useful software and sharing the work in public.</p>
-<p><strong>● Building and sharing work in public</strong></p>
+<img src="https://www.gitskins.com/api/section/hero?username=amennajeeb&theme=github-dark&style=aura" width="100%" alt="Amen Najeeb GitHub profile hero" />
 
-<p><a href="https://github.com/amennajeeb">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/116474145?u=9ff58a94a7738802dac28beeab7fa79324dff0bc&amp;v=4" width="180" alt="Amen Najeeb GitHub avatar" />
-</td>
-</tr>
-</table>
+### DATA ANALYST · BUSINESS INTELLIGENCE
+
+**Building practical analytics and reporting solutions for business operations.**
+
+Sharjah, UAE · Open to Data & BI opportunities
+
+[Portfolio](https://amennajeeb.github.io) &nbsp; / &nbsp; [GitHub](https://github.com/amennajeeb)
+
 </div>
 
-<h2>What teams can evaluate quickly</h2>
+---
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · TypeScript · HTML · Python</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>8 repositories · 0 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>50 contributions · 16 active days</p></td>
-</tr>
-</table>
+## PROFILE
 
-<p><sub>Building useful software and sharing the work in public.</sub></p>
+Computer Science graduate focused on business intelligence, data analysis and reporting.
 
-<h2>Proof at a glance</h2>
+I work with Python, SQL, Excel and Power BI to structure business data, automate reporting workflows and develop analytical solutions.
 
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>8</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>50</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
+My project experience covers UAE medical distribution, trading operations, real estate and supply chain analytics.
 
-<p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=amennajeeb"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=amennajeeb&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F116474145%3Fu%3D9ff58a94a7738802dac28beeab7fa79324dff0bc%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=amennajeeb&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F116474145%3Fu%3D9ff58a94a7738802dac28beeab7fa79324dff0bc%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Amen Najeeb GitHub proof metrics" />
-</picture></a>
-</p>
+## TECHNICAL TOOLKIT
 
-<h2>Selected work</h2>
+| BUSINESS INTELLIGENCE | DATA ANALYSIS | DATABASES |
+|:---:|:---:|:---:|
+| Power BI | Python | MySQL |
+| Excel | Pandas | PostgreSQL |
+| | NumPy | SQLite |
+| | SQL | |
 
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=amennajeeb&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F116474145%3Fu%3D9ff58a94a7738802dac28beeab7fa79324dff0bc%26v%3D4&repos=amennajeeb%2Famennajeeb%2Camennajeeb%2Fuae-trading-mis-automation%2Camennajeeb%2Fmedaxis-medical-erp-bi-system%2Camennajeeb%2Froovio-pg-manager&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=amennajeeb&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F116474145%3Fu%3D9ff58a94a7738802dac28beeab7fa79324dff0bc%26v%3D4&repos=amennajeeb%2Famennajeeb%2Camennajeeb%2Fuae-trading-mis-automation%2Camennajeeb%2Fmedaxis-medical-erp-bi-system%2Camennajeeb%2Froovio-pg-manager&v=recruiter-projects-1&mode=dark" width="100%" alt="Amen Najeeb selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/amennajeeb/amennajeeb">amennajeeb</a></h3>
-<p>A selected public project.</p>
-<p><sub>⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/amennajeeb/amennajeeb">Read the repository →</a></p>
-</td>
-</tr>
-</table>
+## SELECTED PROJECTS
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/amennajeeb/uae-trading-mis-automation">uae-trading-mis-automation</a></h3><p>MIS reporting automation and reconciliation for a simulated UAE trading company (Python, MySQL, Power BI)</p><p><sub>Python · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/amennajeeb/medaxis-medical-erp-bi-system">medaxis-medical-erp-bi-system</a></h3><p>End-to-end BI project: Excel ERP export -&gt; MySQL bronze/silver/gold -&gt; Python forecast -&gt; 7-page Power BI executive dashboard for a medical distributo</p><p><sub>Python · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/amennajeeb/roovio-pg-manager">roovio-pg-manager</a></h3><p>ROOVIO — A modern PG and hostel management application built with React, TypeScript, and Supabase. Manage properties, rooms, tenants, rent, payments,</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
-</tr>
-</table>
+### 01 / MEDAXIS
+**Medical Distribution ERP & BI System**
 
-<h2>Technical toolkit</h2>
+An ERP-style analytics implementation for a simulated UAE medical distributor.
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=amennajeeb&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F116474145%3Fu%3D9ff58a94a7738802dac28beeab7fa79324dff0bc%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=amennajeeb&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F116474145%3Fu%3D9ff58a94a7738802dac28beeab7fa79324dff0bc%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Amen Najeeb technology stack" />
-</picture>
-</p>
+- Sales, purchasing and inventory data modelling
+- Bronze, Silver and Gold data processing layers
+- Supplier, warehouse and delivery analysis
+- Receivables and payment reporting
 
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>79% of public code</sub></td>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>9% of public code</sub></td>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>8% of public code</sub></td>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>3% of public code</sub></td>
-<td width="20%" align="center"><strong>PLpgSQL</strong><br /><sub>1% of public code</sub></td>
-</tr>
-</table>
+`Python` `MySQL` `Pandas` `SQL` `Power BI`
 
-<h2>Consistency signal</h2>
+[VIEW SOURCE CODE](https://github.com/amennajeeb/medaxis-medical-erp-bi-system)
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=amennajeeb&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F116474145%3Fu%3D9ff58a94a7738802dac28beeab7fa79324dff0bc%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=amennajeeb&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F116474145%3Fu%3D9ff58a94a7738802dac28beeab7fa79324dff0bc%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Amen Najeeb contribution activity" />
-</picture>
-</p>
+---
 
-<hr />
+### 02 / UAE TRADING
+**Management Information System Automation**
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/amennajeeb">GitHub</a></td>
-</tr>
-</table>
+A simulated trading business reporting solution focused on structured data processing and management reporting.
 
-<p align="center"><sub>Amen Najeeb · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=amennajeeb">GitSkins</a></sub></p>
+- Automated data preparation
+- SQL reporting and reconciliation
+- Operational reporting workflows
+- Power BI reporting preparation
+
+`Python` `MySQL` `SQL` `Power BI`
+
+[VIEW SOURCE CODE](https://github.com/amennajeeb/uae-trading-mis-automation)
+
+---
+
+### 03 / DUBAI REAL ESTATE
+**Property Market Analytics**
+
+An analysis project using Dubai Land Department open data.
+
+- Property sales and rental transactions
+- Community-level market analysis
+- Transaction trend analysis
+- PostgreSQL data preparation
+
+`Python` `PostgreSQL` `SQL` `Power BI`
+
+---
+
+### 04 / SUPPLYPULSE UAE
+**Supply Chain Analytics Platform**
+
+An ongoing project for a simulated UAE FMCG distributor operating across three warehouses.
+
+- OTIF performance analysis
+- Inventory and stockout monitoring
+- FEFO risk identification
+- Shipment and warehouse reporting
+
+`Python` `SQLite` `SQL` `Power BI`
+
+*Currently in development.*
+
+---
+
+## PROFESSIONAL EXPERIENCE
+
+**Junior Data Analyst**  
+NJN TAXPERT PRO ACC · Kozhikode, India
+
+May 2026 – September 2026
+
+Data analysis, business reporting and data preparation.
+
+## EDUCATION
+
+**B.Tech in Computer Science and Engineering**
+
+2021 – 2025
+
+---
+
+<div align="center">
+
+### OPEN TO UAE OPPORTUNITIES
+
+Data Analyst · Junior Data Analyst · BI Analyst · MIS Executive · Reporting Analyst
+
+[PORTFOLIO](https://amennajeeb.github.io) &nbsp; / &nbsp; [GITHUB](https://github.com/amennajeeb)
+
+</div>
